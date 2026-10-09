@@ -131,5 +131,5 @@ torchrun --nproc-per-node=8 --nnodes=1 --node_rank=0 --master_addr="127.0.0.1" -
 
 ## 📜 协议
 
-- 我们的模型和代码在Apache 2.0协议下开源。
+- 我们的模型和代码是在Apache 2.0协议下开源。
 
